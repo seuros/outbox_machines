@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.1](https://github.com/seuros/outbox_machines/compare/outbox-machines-v0.10.0...outbox-machines-v0.10.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([cb0b7ea](https://github.com/seuros/outbox_machines/commit/cb0b7ea546e3cb2caf115e2ede08b1b27b57ee3a))
+
 ## [0.10.0](https://github.com/seuros/outbox_machines/compare/outbox-machines-v0.9.0...outbox-machines-v0.10.0) (2026-11-16)
 
 
